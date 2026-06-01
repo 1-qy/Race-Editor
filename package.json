@@ -1,0 +1,12 @@
+{
+  "name": "race-editor-server",
+  "version": "1.0.0",
+  "description": "赛程流程编辑器 - 多人协作服务器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "ws": "^8.16.0"
+  }
+}
